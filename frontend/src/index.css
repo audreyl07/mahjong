@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* allows clean wrapping on phones */
+  gap: 0.7rem;
+  padding: 0.9rem 1rem;
+  background: #1a3a2a;
+  border-bottom: 1px solid #0f2317;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-link {
+  color: #c9a84c;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-link:hover {
+  background-color: rgba(201, 168, 76, 0.15);
+  color: #e8c870;
+}
+
+/* Active route highlight */
+.navbar-link.active {
+  background-color: rgba(201, 168, 76, 0.2);
+  color: #e8c870;
+  text-decoration-thickness: 2px;
+}
+
+.navbar-link:focus-visible {
+  outline: 2px solid #c9a84c;
+  outline-offset: 2px;
+}
+
+/* Home page styling */
+.home-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.home-page header {
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.home-page header h1 {
+  margin: 0;
+}
+
+.welcome-section {
+  max-width: 600px;
+  padding: 2rem 1rem;
+}
+
+/* Phone adjustments */
+@media (max-width: 640px) {
+  .navbar {
+    gap: 0.45rem;
+    padding: 0.7rem 0.6rem;
+  }
+
+  .navbar-link {
+    font-size: 0.95rem;
+    padding: 0.35rem 0.5rem;
+  }
+}
+
